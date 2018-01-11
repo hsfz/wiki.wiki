@@ -8,8 +8,4 @@
 
 参考资料：
 
-<references />
-[Category:学生组织](/Category:学生组织 "wikilink")
-[Category:学生社团](/Category:学生社团 "wikilink")
-
 [1] <http://www.crblog.org/user8/117635/archives/2008/844913.html>
