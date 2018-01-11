@@ -52,8 +52,6 @@
 资料来源
 --------
 
-<references />
-
 [1] 奥赛经典/奥林匹克数学中的代数问题：http://www.douban.com/subject/1617638/
 
 [2] 奥赛经典/奥林匹克数学中的几何问题：http://www.douban.com/subject/1498330/
